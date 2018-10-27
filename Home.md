@@ -10,4 +10,3 @@ Tasks in Lab-pages
 
 * [Lab1](Lab1)
 * [Lab2](Lab2)
-
