@@ -9,8 +9,9 @@ Diagramm-Type: Anwendungsfalldiagramm
 
 ![Task2.3.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Task2.3.png)
 # 4) created: reviewed: 
-Diagramm-Type: 
+Diagramm-Type: Aktivitaetsdiagramm
 
+![Task2.4.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Task2.3.png)
 # 6) created: reviewed: 
 Diagramm-Type: 
 
