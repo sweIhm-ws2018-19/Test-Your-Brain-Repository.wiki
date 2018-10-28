@@ -12,7 +12,7 @@ Diagramm-Type: Anwendungsfalldiagramm
 Diagramm-Type: Aktivitaetsdiagramm
 
 ![Lab2-Task4.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task4.png)
-# 6) created: reviewed: 
+# 6) created: Markus Wiesheu reviewed: 
 Diagramm-Type: 
 
 # 7) created: Anton Saatze, reviewed: 
