@@ -23,7 +23,7 @@ Diagramm-Type: Klassendiagramm
 # 8) created: Markus Wiesheu reviewed: 
 Diagramm-Type: Objektdiagramm
 
-![Lab2-Task8v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task8v2.png)
+![Lab2-Task8.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task8.png)
 # 9) created: Anton Saatze, reviewed: 
 Diagramm-Type: Sequencediagramm
 
