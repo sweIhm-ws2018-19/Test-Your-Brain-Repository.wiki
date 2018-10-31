@@ -20,7 +20,8 @@ Diagramm-Type: Klassendiagramm
 
 ![Task2.7.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Task2.7.png)
 # 8) created: reviewed: 
-Diagramm-Type: 
+Diagramm-Type: Aktivitaetsdiagramm
 
+![Lab2-Task8v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task8v2.png)
 # 9) created: Anton Saatze, reviewed: 
 Diagramm-Type: 
