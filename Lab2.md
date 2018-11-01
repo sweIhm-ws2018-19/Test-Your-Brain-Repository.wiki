@@ -14,7 +14,8 @@ Diagramm-Type: Aktivitaetsdiagramm
 ![Lab2-Task4v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task4v2.png)
 # 6) created: M.  Wiesheu reviewed: A. Saatze 
 Diagramm-Type: Aktivitaetsdiagramm
-The cases about not existing, but requested product or if the custumer is not payable (maybe because of debt) should be discussed with our customer. In our prototype we ignore it. 
+Sonderfälle werden hier nicht betrachtet und sollten mit dem Kunden nochmal abgesprochen werden.
+Sonderfälle wären zum beispiel Waren die angefragt wurden, aber nicht vorhanden sind, oder eine Zahlungsunfähigkeit des Käufers. 
 
 ![Lab2-Task6v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task6v2.png)
 # 7) created: A. Saatze, reviewed: M. Wiesheu 
