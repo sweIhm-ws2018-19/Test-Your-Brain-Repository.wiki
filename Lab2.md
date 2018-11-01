@@ -14,6 +14,7 @@ Diagramm-Type: Aktivitaetsdiagramm
 ![Lab2-Task4v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task4v2.png)
 # 6) created: Markus Wiesheu reviewed: 
 Diagramm-Type: Aktivitaetsdiagramm
+The cases about not existing, but requested product or if the custumer is not payable (maybe because of debt) should be discussed with our customer. In our prototype we ignore it. 
 
 ![Lab2-Task6v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task6v2.png)
 # 7) created: Anton Saatze, reviewed: 
