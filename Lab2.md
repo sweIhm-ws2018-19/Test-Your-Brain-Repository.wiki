@@ -11,11 +11,11 @@ Diagramm-Type: Anwendungsfalldiagramm
 # 4) created: Markus Wiesheu reviewed: 
 Diagramm-Type: Aktivitaetsdiagramm
 
-![Lab2-Task4v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task4.png)
+![Lab2-Task4v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task4v2.png)
 # 6) created: Markus Wiesheu reviewed: 
 Diagramm-Type: Aktivitaetsdiagramm
 
-![Lab2-Task6v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task6.png)
+![Lab2-Task6v2.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/src/UML/Lab2-Task6v2.png)
 # 7) created: Anton Saatze, reviewed: 
 Diagramm-Type: Klassendiagramm
 
