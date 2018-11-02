@@ -1,12 +1,10 @@
-# Wiki of Alexa Skill
+# Test your Brain - Alexa Skill
 
-course: Softwareengineering
+course: Softwareengineering / Digitales Marketing
 
-Group: 34 on Friday
+Group: Fr-34
 
-Authors: Anton Saatze, Markus Wiesheu
+Authors: Anton Saatze, Markus Wiesheu, Jessica Simon, Jennifer Arnegger
 
-Tasks in Lab-pages
+Beschreibung:
 
-* [Lab1](Lab1)
-* [Lab2](Lab2)
