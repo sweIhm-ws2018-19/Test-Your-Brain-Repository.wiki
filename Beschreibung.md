@@ -2,4 +2,4 @@
 
 [Excel](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Datenbank-Allgemeinwissenstest.xlsx)
 
-![1](         skillproject-fr-34/FK14/Bildschirmfoto 2018-11-02 um 14.37.56.png       )
+![1](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Bildschirmfoto%202018-11-02%20um%2014.37.56.png)
