@@ -3,3 +3,7 @@
 [Excel](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Datenbank-Allgemeinwissenstest.xlsx)
 
 ![1](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Bildschirmfoto%202018-11-02%20um%2014.37.56.png)
+
+![2](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Bildschirmfoto%202018-11-02%20um%2014.38.18.png)
+
+![3](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Bildschirmfoto%202018-11-02%20um%2014.38.35.png)
