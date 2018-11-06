@@ -14,6 +14,28 @@ public class Konto {
 
 ```
 
+```java
+
+package UML;
+
+public class Adresse {
+
+    private String strasse;
+    private int hausnummer;
+    private String plz;
+    private String ort;
+
+}
+
+```
+
+```java
+
+package UML;
+
+public class Geldbetrag {}
+```
+
 
 
 # Lab 1: Task 5, created: Markus Wiesheu, reviewed: Anton Saatze
