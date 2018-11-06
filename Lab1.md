@@ -1,5 +1,7 @@
 # Lab 1: Task 4, created: Markus Wiesheu, reviewed: Anton Saatze
+
 '''
+
 package UML;
 
 
@@ -25,6 +27,7 @@ public class Konto {
     }
 
 }
+
 '''
 
 
