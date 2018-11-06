@@ -34,6 +34,29 @@ public class Adresse {
 package UML;
 
 public class Geldbetrag {}
+
+```
+
+```Java
+
+package UML;
+
+public class Geschäftskunde {
+
+    private String firmenname;
+    private Adresse domizilAdresse;
+}
+
+```
+
+```Java
+
+package UML;
+
+public class Kunde {
+
+    private Konto konto;
+}
 ```
 
 
