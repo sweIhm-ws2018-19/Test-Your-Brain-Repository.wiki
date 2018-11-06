@@ -1,10 +1,8 @@
 # Lab 1: Task 4, created: Markus Wiesheu, reviewed: Anton Saatze
 
-```
+```java
 
 package UML;
-
-
 
 public class Konto {
 
@@ -18,17 +16,11 @@ public class Konto {
 
     }
 
-
-
     public void einzahlen(Geldbetrag eingangsBetrag){
-
-
-
     }
-
 }
 
-´´´
+```
 
 
 
