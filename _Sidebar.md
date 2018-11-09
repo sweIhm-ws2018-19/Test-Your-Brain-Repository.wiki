@@ -4,6 +4,7 @@
 
 * [Beschreibung](Beschreibung)
 * [Beispieldurchlauf](Beispiel)
+* [Kommandos an Alexa](Kommandos)
 
 # Labs:
 * [Lab1](Lab1)
