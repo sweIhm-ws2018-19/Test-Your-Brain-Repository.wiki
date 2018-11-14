@@ -13,7 +13,7 @@
 **Ergebnisse:** Der Skill beendet sich und speichert den Score des Spielers.
 
 **Ablauf:** 
-Der Nutzer sagt:" Alexa stop".
-Alexa antwortet mit einer abschließenden Nachricht und dem erreichten Score.
+1. Der Nutzer sagt:" Alexa stop".
+2. Alexa antwortet mit einer abschließenden Nachricht und dem erreichten Score.
 
 **Änderungen:** Score wird in DynamoDB eingetragen.
