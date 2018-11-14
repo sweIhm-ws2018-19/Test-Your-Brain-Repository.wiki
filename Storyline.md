@@ -1,5 +1,3 @@
-<video src="video.mp4" width="320" height="200" controls preload></video>
-
 https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Getstoryline%20Test%20ALEXA.mp4
 
 Eine Beschreibung des Skills in .docx form gibt es
