@@ -4,9 +4,9 @@
 
 # Beschreibungen der Anwendungsfälle
 
-[Skill starten](Skill starten)
+[Skill starten](Skill_starten)
 
-[Skill abbrechen](Skill abbrechen)
+[Skill abbrechen](Skill_abbrechen)
 
 [Highscore abfragen](Highscore abfragen)
 
