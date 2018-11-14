@@ -16,4 +16,4 @@ Dafür stellt uns Alexa Fragen in **verschiedenen Schwierigkeitsgraden** und aus
 
 Über ein Highscore kann man den eigenen **Lernfortschritt** schließlich betrachten.
 
-Hier geht es zu einem [Beispieldurchlauf](Storyline) und der Storyline.
+Hier geht es zu einem [Beispieldurchlauf](Storyline) und der [Storyline](Storyline).
