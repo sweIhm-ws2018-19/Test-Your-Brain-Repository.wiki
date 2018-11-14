@@ -13,8 +13,8 @@
 **Ergebnisse:** Der Skill startet.
 
 **Ablauf:** 
-Der Nutzer sagt:" Alexa starte Test your Brain".
-Alexa antwortet mit einer Begrüßung.
+1. Der Nutzer sagt:" Alexa starte Test your Brain".
+2. Alexa antwortet mit einer Begrüßung.
 
 **Änderungen:** -
 
