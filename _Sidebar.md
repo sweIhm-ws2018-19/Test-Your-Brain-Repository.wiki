@@ -1,9 +1,8 @@
 [Home](Home)
 
-# Beschreibungen
+# Informationen, Beschreibungen
 
 * [Storyline](Storyline)
-* [Beispieldurchlauf](Beispiel)
 * [Kommandos](Kommandos)
 
 # Labs:
