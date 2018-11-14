@@ -1,4 +1,5 @@
-https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Getstoryline%20Test%20ALEXA.mp4
+Ein Video des Prototypes von Storyline gibt es 
+[hier](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Getstoryline%20Test%20ALEXA.mp4)
 
 Eine Beschreibung des Skills in .docx form gibt es
 [hier](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Test%20your%20Brain.docx)
