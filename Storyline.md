@@ -1,8 +1,13 @@
-[Beschreibung](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Test%20your%20Brain.docx)
+https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Getstoryline%20Test%20ALEXA.mp4
 
-[Excel](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Datenbank-Allgemeinwissenstest.xlsx)
+Eine Beschreibung des Skills in .docx form gibt es
+[hier](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Test%20your%20Brain.docx)
 
-https://getstoryline.com/shared/projects/a998e5021ee917808b57cd19005487775d301772
+Einen Beispieldurchlauf in .docx form gibt es
+[hier](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Datenbank-Allgemeinwissenstest.xlsx)
+
+Unsere Storyline gibt es 
+[hier](https://getstoryline.com/shared/projects/a998e5021ee917808b57cd19005487775d301772)
 
 ![1](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/FK14/Bildschirmfoto%202018-11-02%20um%2014.37.56.png)
 
