@@ -6,7 +6,7 @@
 
 **Authors:** _Anton Saatze, Markus Wiesheu, Jessica Simon, Jennifer Arnegger_
 
-**Beschreibung:**
+**Systemidee:**
 
 Der Alexa Skil "Test your Brain" ist ein **Allgemeinwissenstest** für Jung und Alt. Aufgrund von oft fehlender Allgemeinbildung ist uns die Idee gekommen, einen Allgemeinwissens test aufzubauen. Dieser kann **unterwegs** und **zuhause** durchgeführt werden.
 
@@ -16,3 +16,4 @@ Dafür stellt uns Alexa Fragen in **verschiedenen Schwierigkeitsgraden** und aus
 
 Über ein Highscore kann man den eigenen **Lernfortschritt** schließlich betrachten.
 
+[Beispieldurchlauf & Storyline](Storyline)
