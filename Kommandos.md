@@ -5,16 +5,27 @@
 # Beschreibungen der Anwendungsfälle
 
 [Skill starten](Skill starten)
+
 [Skill abbrechen](Skill abbrechen)
+
 [Highscore abfragen](Highscore abfragen)
+
 [Schwierigkeit wechseln/festlegen](Schwierigkeit)
+
 [Antwort eingeben](Antwort)
+
 [Frage wiederholen](Frage wiederholen)
+
 [Letzte Scores betrachten](Letzte Scores betrachten)
+
 [Lösungsvorschläge anfragen](Lösungsvorschläge anfragen)
+
 [Hinweis anfragen](Hinweis anfragen)
+
 [Spielregeln erklären lassen](Spielregeln)
+
 [Kategorie wechseln/festlegen](Kategorie)
+
 [Aktuellen Score erfragen](Aktueller Score)
 
 
