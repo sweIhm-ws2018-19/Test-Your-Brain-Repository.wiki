@@ -2,7 +2,7 @@
 
 # Beschreibungen
 
-* [Beschreibung](Beschreibung)
+* [Storyline](Storyline)
 * [Beispieldurchlauf](Beispiel)
 * [Kommandos](Kommandos)
 
