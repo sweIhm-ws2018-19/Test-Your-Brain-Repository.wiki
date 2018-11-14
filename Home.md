@@ -1,12 +1,12 @@
 # Test your Brain - Alexa Skill
 
-course: Softwareengineering / Digitales Marketing
+**course** _Softwareengineering / Digitales Marketing_
 
-Group: Fr-34
+**Group:** _Fr-34_
 
-Authors: Anton Saatze, Markus Wiesheu, Jessica Simon, Jennifer Arnegger
+**Authors:** _Anton Saatze, Markus Wiesheu, Jessica Simon, Jennifer Arnegger_
 
-Beschreibung:
+*Beschreibung:*
 
 Der Alexa Skil "Test your Brain" ist ein Allgemeinwissenstest für Jung und Alt. Aufgrund von oft fehlender Allgemeinbildung ist uns die Idee gekommen, einen Allgemeinwissens test aufzubauen. Dieser kann unterwegs und zuhause durchgeführt werden. 
 
