@@ -16,8 +16,7 @@
 
 **Ablauf**:
 
-    Der Nutzer sagt:" Alexa, gib mir einen Lösungshinweis".
-    Alexa nennt einen Lösungshinweis zur aktuell gestellten Frage um dem Nutzer die Beantwortung der Frage
-    zu erleichtern.
+1. Der Nutzer sagt:" Alexa, gib mir einen Lösungshinweis".
+2. Alexa nennt einen Lösungshinweis zur aktuell gestellten Frage um dem Nutzer die Beantwortung der Frage zu erleichtern.
 
 **Änderungen**: -
