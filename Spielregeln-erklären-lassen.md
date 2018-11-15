@@ -1,6 +1,6 @@
 
 
-**Name**: Spielregeln
+**Name**: Spielregeln erklären lassen
 
 **Kurzbeschreibung**: Alexa erklärt dem Benutzer die Spielregeln
 
