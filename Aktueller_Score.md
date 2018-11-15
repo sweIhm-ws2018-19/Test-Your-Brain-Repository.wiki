@@ -16,7 +16,7 @@
 
 **Ablauf**:
 
-    Benutzer fragt: "Alexa, was ist mein aktueller Score".
-    Alexa antwortet mit dem aktuellen Score.
+1. Benutzer fragt: "Alexa, was ist mein aktueller Score".
+2. Alexa antwortet mit dem aktuellen Score.
 
 **Änderungen**: -
