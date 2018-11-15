@@ -1,1 +1,1 @@
-![Fachklassen(1).png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/Fachklassen(1).png)
+![Fachklassen.png](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/Fachklassen.png)
