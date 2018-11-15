@@ -6,7 +6,7 @@
 
 **Auslöser:** Der Nutzer möchte den Skill starten.
 
-**Vorbedingungen:** Alexa muss gestatet sein
+**Vorbedingungen:** Alexa muss gestatet sein.
 
 **Eingehende Informationen:** -
 
