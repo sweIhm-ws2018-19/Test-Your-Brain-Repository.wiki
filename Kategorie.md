@@ -16,7 +16,7 @@
 
 **Ablauf**:
 
-    Benutzer sagt: "Alexa, stelle mir Fragen aus Kategorie X"
-    Alexa stellt künftig fragen aus Kategorie X
+1. Benutzer sagt: "Alexa, stelle mir Fragen aus Kategorie X"
+2. Alexa stellt künftig fragen aus Kategorie X
 
 **Änderungen**: -
