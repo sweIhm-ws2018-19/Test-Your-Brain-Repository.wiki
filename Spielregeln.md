@@ -1,23 +1,24 @@
 
 
-**Name**: Hinweis anfragen
+**Name**: Spielregeln
 
-**Kurzbeschreibung**: Alexa gibt einen Hinweis zur aktuellen Frage aus. 
+**Kurzbeschreibung**: Alexa erklärt dem Benutzer die Spielregeln
 
 **Akteure**: Benutzer, Alexa
 
-**Auslöser**: Der Benutzer fragt nach einem Hinweis zur aktuellen Frage.
+**Auslöser**: Der Spieler startet den Skill und Alexa fragt ob sie die Spielregeln erklären soll. Auf diese Frage muss      
+              der Benutzer mit "ja" beantworten. 
 
-**Vorbedingungen**: Alexa muss mindestens eine Frage gestellt haben haben die noch nicht beantwortet wurde. 
+**Vorbedingungen**: Der Skill muss zuvor gestartet worden sein.  
 
 **Eingehende Informationen**: -
 
-**Ergebnisse**: Alexa gibt einen Lösungshinweis zur aktuellen Frage.
+**Ergebnisse**: Alexa erklärt die Spielregeln.
 
 **Ablauf**:
 
-    Der Nutzer sagt:" Alexa, gib mir einen Lösungshinweis".
-    Alexa nennt einen Lösungshinweis zur aktuell gestellten Frage um dem Nutzer die Beantwortung der Frage
-    zu erleichtern.
+    Alexa sagt:"Soll ich dir die Spielregeln erklrären?".
+    Benutzer antwortet mit "Ja". 
+    Alexa erklärt die Spielregeln.
 
 **Änderungen**: -
