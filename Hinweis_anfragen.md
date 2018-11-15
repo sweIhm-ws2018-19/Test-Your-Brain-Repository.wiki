@@ -1,23 +1,23 @@
 
 
-Name: Hinweis anfragen
+**Name**: Hinweis anfragen
 
-Kurzbeschreibung: Alexa gibt einen Hinweis zur aktuellen Frage aus. 
+**Kurzbeschreibung**: Alexa gibt einen Hinweis zur aktuellen Frage aus. 
 
-Akteure: Benutzer, Alexa
+**Akteure**: Benutzer, Alexa
 
-Auslöser: Der Benutzer fragt nach einem Hinweis zur aktuellen Frage.
+**Auslöser**: Der Benutzer fragt nach einem Hinweis zur aktuellen Frage.
 
-Vorbedingungen: Alexa muss mindestens eine Frage gestellt haben haben die noch nicht beantwortet wurde. 
+**Vorbedingungen**: Alexa muss mindestens eine Frage gestellt haben haben die noch nicht beantwortet wurde. 
 
-Eingehende Informationen: -
+**Eingehende Informationen**: -
 
-Ergebnisse: Alexa gibt einen Lösungshinweis zur aktuellen Frage.
+**Ergebnisse**: Alexa gibt einen Lösungshinweis zur aktuellen Frage.
 
-Ablauf:
+**Ablauf**:
 
     Der Nutzer sagt:" Alexa, gib mir einen Lösungshinweis".
     Alexa nennt einen Lösungshinweis zur aktuell gestellten Frage um dem Nutzer die Beantwortung der Frage
     zu erleichtern.
 
-Änderungen: -
+**Änderungen**: -
