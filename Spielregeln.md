@@ -17,8 +17,8 @@
 
 **Ablauf**:
 
-    Alexa sagt:"Soll ich dir die Spielregeln erklrären?".
-    Benutzer antwortet mit "Ja". 
-    Alexa erklärt die Spielregeln.
+1. Alexa sagt:"Soll ich dir die Spielregeln erklrären?".
+2. Benutzer antwortet mit "Ja". 
+3. Alexa erklärt die Spielregeln.
 
 **Änderungen**: -
