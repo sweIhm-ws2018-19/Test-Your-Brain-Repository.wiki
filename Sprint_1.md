@@ -12,4 +12,4 @@ Außerdem soll es möglich sein, während des Spiels also vor oder nach einer Fr
 ### Initiale Kategorie einstellen
 _Als Spieler möchte ich vor dem eigentlichen Spiel einstellen können, aus welcher Kategorie die mir gestellten Fragen sein werden._
 
-![Sequenzdiagram Kategorie](skillproject-fr-34/UML/sequenzdiagram_set_Kategory.png)
+![Sequenzdiagram Kategorie](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/sequenzdiagram_set_Kategory.png)
