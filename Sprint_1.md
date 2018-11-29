@@ -1,5 +1,3 @@
-## Sprint 1
-
 # Sprint-Ziel
 Ziel des Sprints ist es den Skill "test your brain" zu starten und initial die Spieleinstellungen setzen zu können. 
 Zusätzlich soll sich der Spieler zu Spielbeginn die Spielregeln ausgeben lassen können. 
@@ -70,4 +68,8 @@ Schon beim Start des Skills wird der Spieler gefragt ob er die Regeln erklärt b
 
 Die Abbildung 1.3 beschreibt außerdem grob den gesamten Ablauf der Spielkonfiguration und deckt damit fast alle implementierten Funktionalitäten von Sprint 1 ab.
 
-### 
+### Spiel abbrechen
+_Ich als Spieler möchte das Spiel abbrechen können, wenn ich z.B. keine Lust oder Zeit mehr habe._
+
+Dieser Intent wird durch Befehle wie "stop" oder "beende test your brain" gestartet und beendet den Skill. 
+Alexa gibt einen Abschiedsgruß aus und der Skill ist beendet. Weitere Funktionalitäten wie "Score speichern" sollen noch nicht Implementiert sein.
