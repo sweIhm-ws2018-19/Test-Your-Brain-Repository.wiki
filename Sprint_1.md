@@ -1,10 +1,12 @@
 # Sprint-Ziel
-Ziel des Sprints ist es den Skill "test your brain" zu starten und initial die Spieleinstellungen setzen zu können. 
+Ziel des Sprints ist es den Skill "test your brain" zu starten, zu beenden und initial die Spieleinstellungen setzen zu können.
 Zusätzlich soll sich der Spieler zu Spielbeginn die Spielregeln ausgeben lassen können. 
 
 Die initialen Spieleinstellungen sind Kategorie und Schwierigkeit. Der Spieler muss also vor der ersten Frage Kategorie und Schwierigkeit wählen. Erst danach können Fragen gestellt werden.
 
 Außerdem soll es möglich sein, während des Spiels also vor oder nach einer Frage, die Schwierigkeit oder die Kategorie zu wechseln.
+
+Sobald der Spieler den Skill beendet, wird eine Abschieds Nachricht ausgegeben.
 
 # Zusammenfassung der wesentlichen User Stories
 ### Initiale Kategorie einstellen
