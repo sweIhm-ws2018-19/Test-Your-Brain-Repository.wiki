@@ -36,7 +36,7 @@ Als Spieler möchte ich selbstständig die Schwierigkeit der Fragen wechseln kö
 
 Dieser Intent ist sehr ähnlich zu _"Initiale Schwierigkeit einstellen"_. Der Unterschied liegt jedoch im Status in dem sich das Spiel aktuell befindet, sowie in den Aussagen um den Intent zu starten. <br>
 Der GameState benötigt dafür den Status GAME.<br>
-Der Intent wird durch eine der folgenden Aussagen gestartet: 
+Der Intent wird durch eine der folgenden Aussagen gestartet:  <br>
 Wechsele Kategorie zu Politik, <br>
 ...<br>
 Wechsele Kategorie zu Sonstiges
@@ -48,7 +48,7 @@ _Als Spieler möchte ich selbstständig die Kategorie der Fragen wechseln könne
 
 Dieser Intent ist sehr ähnlich zu _"Initiale Kategorie einstellen"_. Der Unterschied liegt jedoch im Status in dem sich das Spiel aktuell befindet, sowie in den Aussagen um den Intent zu starten. <br>
 Der GameState benötigt dafür den Status GAME.<br>
-Der Intent wird durch eine der folgenden Aussagen gestartet: 
+Der Intent wird durch eine der folgenden Aussagen gestartet: <br>
 Wechsele Schwierigkeitsstufe auf leicht, <br>
 Wechsele Schwierigkeitsgrad auf leicht, <br>
 Wechsele Schwierigkeitsstufe zu leicht, <br>
