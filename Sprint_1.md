@@ -32,9 +32,9 @@ Der Intent wird durch eine der folgenden Aussagen gestartet: Schwer, sehr Schwer
 
 
 ### Kategorie wechseln
-_Als Spieler möchte ich selbstständig die Kategorie der Fragen wechseln können._
+Als Spieler möchte ich selbstständig die Schwierigkeit der Fragen wechseln können._
 
-Dieser Intent ist sehr ähnlich zu _"Initiale Kategorie einstellen"_. Der Unterschied liegt jedoch im Status in dem sich das Spiel aktuell befindet, sowie in den Aussagen um den Intent zu starten. <br>
+Dieser Intent ist sehr ähnlich zu _"Initiale Schwierigkeit einstellen"_. Der Unterschied liegt jedoch im Status in dem sich das Spiel aktuell befindet, sowie in den Aussagen um den Intent zu starten. <br>
 Der GameState benötigt dafür den Status GAME.<br>
 Der Intent wird durch eine der folgenden Aussagen gestartet: 
 Wechsele Kategorie zu Politik, <br>
@@ -43,5 +43,18 @@ Wechsele Kategorie zu Sonstiges
 
 Als Sequenzdiagram sähe es Abbildung 1.1 sehr ähnlich. Lediglich die Rolle InsertCategory würde durch SelectCategoryIntent ersetzt werden.
 
- 
+### Schwierigkeit wechseln
+_Als Spieler möchte ich selbstständig die Kategorie der Fragen wechseln können._
+
+Dieser Intent ist sehr ähnlich zu _"Initiale Kategorie einstellen"_. Der Unterschied liegt jedoch im Status in dem sich das Spiel aktuell befindet, sowie in den Aussagen um den Intent zu starten. <br>
+Der GameState benötigt dafür den Status GAME.<br>
+Der Intent wird durch eine der folgenden Aussagen gestartet: 
+Wechsele Schwierigkeitsstufe auf leicht, <br>
+Wechsele Schwierigkeitsgrad auf leicht, <br>
+Wechsele Schwierigkeitsstufe zu leicht, <br>
+Wechsele Schwierigkeitsgrad zu leicht <br>
+...<br>
+Wechsele Schwierigkeitsgrad zu schwer
+
+Als Sequenzdiagram sähe es Abbildung 1.2 sehr ähnlich. Lediglich die Rolle InsertDifficulty würde durch SelectDifficultyIntent ersetzt werden. 
 
