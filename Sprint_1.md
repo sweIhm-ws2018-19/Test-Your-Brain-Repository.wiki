@@ -58,3 +58,16 @@ Wechsele Schwierigkeitsgrad zu schwer
 
 Als Sequenzdiagram sähe es Abbildung 1.2 sehr ähnlich. Lediglich die Rolle InsertDifficulty würde durch SelectDifficultyIntent ersetzt werden. 
 
+### Spielregeln erklären lassen
+
+_Wenn ich als Spieler den Skill z.B. zum ersten Mal starte möchte ich gerne die Spielregeln erklärt bekommen._
+
+![Aktivitätsdiagram](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/Aktivitätsdiagram.png)
+(abb. 1.3)
+
+Schon beim Start des Skills wird der Spieler gefragt ob er die Regeln erklärt bekommen möchte. Durch die einfache Eingabe "Ja" oder "Nein" werden anschließend die Regeln erklärt oder auch nicht. Da die Auslöse Begriffe "Ja" und "Nein" eventuell später aber noch öfter gebraucht werden und dabei nicht jedes mal der Intent zum erklären der Regeln erscheinen soll, wird auch noch auf den GameState des GameLogic objekts geachtet. Nur wenn der Status mit Rule übereinstimmt, können die Regeln durch ein einfaches "Ja" erklärt werden.
+
+
+Die Abbildung 1.3 beschreibt außerdem grob den gesamten Ablauf der Spielkonfiguration und deckt damit fast alle implementierten Funktionalitäten von Sprint 1 ab.
+
+### 
