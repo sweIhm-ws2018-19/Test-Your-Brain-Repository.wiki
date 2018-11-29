@@ -13,12 +13,19 @@ Außerdem soll es möglich sein, während des Spiels also vor oder nach einer Fr
 _Als Spieler möchte ich vor dem eigentlichen Spiel einstellen können, aus welcher Kategorie die mir gestellten Fragen sein werden._
 
 ![Sequenzdiagram Kategorie](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/sequenzdiagram_set_Kategory.png)
+_(abb. 1.1)_<br>
 Wenn der Spieler eine Kategorie eingibt, so muss diese auch mit einer möglichen Antwort übereinstimmen. Dafür wird die Antwort des Spielers mit dem Enum GameCategory abgeglichen und in der GameLogic gespeichert.<br> 
-Sollte der Spieler eine ungültige Kategorie eingegeben haben, so kann der Skill nicht starten, da er in der _canHandle_ Methode abgelehnt wird.
+Sollte der Spieler eine ungültige Kategorie eingegeben haben, so kann der Skill nicht starten, da er in der _canHandle_ Methode abgelehnt wird.<br>
+In der canHandle Methode wird mithilfe des GameState Enums überprüft ob die Kategorie erstmals gesetzt werden kann. Der GameState benötigt dafür den Status CONFIG.
+
 
 ### Initiale Schwierigkeit einstellen
 _Als Spieler möchte ich vor dem eigentlichen Spiel einstellen können, wie schwierig die mir gestellten Fragen sein werden._
 
 ![Sequenzdiagram Schwierigkeit](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/sequenzdiagram_set_Difficulty.png)
+_(abb. 1.2)_<br>
 Wenn der Spieler eine Schwierigkeit eingibt, so muss diese auch mit einer möglichen Antwort übereinstimmen. Vor allem müssen Synonyme wie "einfach", "leicht", "easy" auf eine unserer Vorhandenen Schwierigkeiten gemapt werden. Dafür wird die Antwort des Spielers mit dem Enum GameDifficulty abgeglichen und in der GameLogic gespeichert.<br>
-Sollte der Spieler eine ungültige Schwierigkeit eingegeben haben, so kann der Skill nicht starten, da er in der _canHandle_ Methode abgelehnt wird. Falls der Skill doch starten kann, sollten die Schwierigkeitsgrade, der Slot Types aus dem JSON File (de_DE) mit dem Enum GameDifficulty verglichen werden. 
+Sollte der Spieler eine ungültige Schwierigkeit eingegeben haben, so kann der Skill nicht starten, da er in der _canHandle_ Methode abgelehnt wird. Falls der Skill doch starten kann, sollten die Schwierigkeitsgrade, der Slot Types aus dem JSON File (de_DE) mit dem Enum GameDifficulty verglichen werden.<br>
+In der canHandle Methode wird mithilfe des GameState Enums überprüft ob die Schwierigkeit erstmals gesetzt werden kann. Der GameState benötigt dafür den Status CONFIG.
+
+### Kategorie wechseln
