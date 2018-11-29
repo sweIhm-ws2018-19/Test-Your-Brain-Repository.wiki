@@ -7,7 +7,7 @@
 * [Fachklassenmodell](Fachklassenmodell)
 
 # Sprints
-* Sprint 1
+* [Sprint 1](Sprint_1)
 
 
 # Labs:
