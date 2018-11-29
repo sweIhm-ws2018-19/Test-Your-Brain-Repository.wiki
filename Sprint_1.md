@@ -32,3 +32,16 @@ Der Intent wird durch eine der folgenden Aussagen gestartet: Schwer, sehr Schwer
 
 
 ### Kategorie wechseln
+_Als Spieler möchte ich selbstständig die Kategorie der Fragen wechseln können._
+
+Dieser Intent ist sehr ähnlich zu _"Initiale Kategorie einstellen"_. Der Unterschied liegt jedoch im Status in dem sich das Spiel aktuell befindet, sowie in den Aussagen um den Intent zu starten. <br>
+Der GameState benötigt dafür den Status GAME.<br>
+Der Intent wird durch eine der folgenden Aussagen gestartet: 
+Wechsele Kategorie zu Politik, <br>
+...<br>
+Wechsele Kategorie zu Sonstiges
+
+Als Sequenzdiagram sähe es Abbildung 1.1 sehr ähnlich. Lediglich die Rolle InsertCategory würde durch SelectCategoryIntent ersetzt werden.
+
+ 
+
