@@ -34,11 +34,11 @@ Sobald eine Frage beantwortet wurde, egal ob Richtig oder Falsch, wird diese aus
 Der Spieler kann sich nach dem Stellen der Frage, diese wiederholen lassen. 
 Dafür gibt es folgende Auslöser:
 `
-was
-noch mal
-wiederholung bitte
-Wiederholung
-Wiederhole
+was,
+noch mal,
+wiederholung bitte,
+Wiederholung,
+Wiederhole,
 Wiederhole die Frage
 `
 
@@ -46,11 +46,7 @@ Wiederhole die Frage
 
 Der Spieler kann sich auch helfen lassen indem er nach einem "Hinweis" fragt. 
 Dafür gibt es folgende Auslöser:
-* Hinweis
-
-### Welche neuen Intents brauchen wir?
-* Frage wiederholen
-* Lösungshinweis
+`Hinweis`
 
 
 
