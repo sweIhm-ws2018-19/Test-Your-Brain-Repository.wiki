@@ -1,8 +1,11 @@
 Datenbank Anbindung:
 
 * Datenbank erstellen
+
 Die Datenbank wurde einmalig über die AWS Console erstellt und über die ID mit dem SKill (lambda function) verbunden.
+
 * Daten eingeben
+
 Die Daten in der Datenbank wurden einmalig über die AWS Console eingegeben und enthalten die Fragen unseres SKills. <br>Dazu gehören: 
 
 1. Auswahlmoeglichkeit
@@ -14,6 +17,7 @@ Die Daten in der Datenbank wurden einmalig über die AWS Console eingegeben und 
 7. Themengebiet
 
 * Daten auslesen
+
 Die Daten können ausgelesen werden und von Alexa ausgegeben werden. 
 
 Fragen auslesen & stellen:
