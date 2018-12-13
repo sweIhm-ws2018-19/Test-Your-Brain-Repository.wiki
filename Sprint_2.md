@@ -1,4 +1,4 @@
-Datenbank Anbindung:
+### Datenbank Anbindung:
 
 * Datenbank erstellen
 
@@ -20,13 +20,13 @@ Die Daten in der Datenbank wurden einmalig über die AWS Console eingegeben und 
 
 Die Daten können ausgelesen werden und von Alexa ausgegeben werden. 
 
-Fragen auslesen & stellen:
+### Fragen auslesen & stellen:
 * Datenbank Infos zu Question mappen
 * nach beantwortung von Question diese als "Gefragt" bezeichnen (fragen nicht doppelt fragen)
 * Frage wiederholen
 
 
-Welche neuen Intents brauchen wir?
+### Welche neuen Intents brauchen wir?
 * Frage wiederholen
 * Lösungshinweis
 
