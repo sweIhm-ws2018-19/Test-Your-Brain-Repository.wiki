@@ -33,12 +33,14 @@ Sobald eine Frage beantwortet wurde, egal ob Richtig oder Falsch, wird diese aus
 
 Der Spieler kann sich nach dem Stellen der Frage, diese wiederholen lassen. 
 Dafür gibt es folgende Auslöser:
-_* was
-* noch mal
-* wiederholung bitte
-* Wiederholung
-* Wiederhole
-* Wiederhole die Frage_
+`
+was
+noch mal
+wiederholung bitte
+Wiederholung
+Wiederhole
+Wiederhole die Frage
+`
 
 * Hinweis erfragen
 
