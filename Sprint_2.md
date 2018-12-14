@@ -48,5 +48,5 @@ Der Spieler kann sich auch helfen lassen indem er nach einem "Hinweis" fragt.
 Dafür gibt es folgende Auslöser:
 `Hinweis`
 
-
-
+### Ablauf von Frage-beantworten
+![Ablaufdiagram](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/sprint2Aktivitaetsdiagram.jpg)
