@@ -49,8 +49,13 @@ Dafür gibt es folgende Auslöser:
 `Hinweis`
 ### Ablauf von Frage-beantworten
 ![Ablaufdiagram](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/sprint2Aktivitaetsdiagram.jpg)
-<br> (Abb. 4)
-Das Diagramm zeigt den Ablauf einer gestellten und beantworteten Frage. Dem Spieler sind aber auch die Optionen gegeben, sich Hinweise oder Lösungsvorschläge anzeigen zu lassen. 
+<br> (Abb. 4) <br>
+Das Diagramm zeigt den Ablauf einer gestellten und beantworteten Frage. Dem Spieler sind aber auch die Optionen gegeben, sich Hinweise oder Lösungsvorschläge anzeigen zu lassen. Nach dem Beantworten einer Frage, wird die Frage aus der GameLogik entfernt um sicher zu stellen, dass der Spieler in dieser Session die Frage nicht erneut gestellt bekommt. Ein Scoresystem welches zählt wie viele Fragen richtig oder Falsch beantwortet wurden ist für Sprint 3 geplant.
+
+Um aufzuzeigen welche Intents im Spielverlauf den Status des Spiels beeinflussen, und damit die Interaktionsmöglichkeiten des Spielers, dient folgendes Diagram. Die Knoten stellen den aktuellen Spielzustand ("GameState") dar und die Übergänge werden durch diverse Intents ausgelöst. Der Skill startet auf jeden Fall im Zustand "RULES", kann aber aus jedem Zustand aus beendet werden.
+![SpielZustandsDiagram](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/ZustandsDiagram.jpg)
+Bevor der Spieler Fragen beantworten kann, oder sich Lösungshinweise geben lassen kann, muss logischer weise erst eine Frage gestellt worden sein. Das wird sichert gestellt, indem Antworten erst im Zustand "Answer" eingegeben werden können.
+In diesen Zustand kann man nur durch eine gestellte Frage gelangen. Um eine Frage gestellt zu bekommen, muss man sich im Zustand "Game" befinden. Diesen erreicht man wiederum nur wenn man die Spieleinstellungen getroffen hat. Es gibt aber auch Intents, die den Zustand des Spiels nicht beeinflussen.
 
 
 ### Probleme und daraus resultierende Änderungen
