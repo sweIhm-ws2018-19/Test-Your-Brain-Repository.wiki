@@ -49,6 +49,8 @@ Dafür gibt es folgende Auslöser:
 `Hinweis`
 ### Ablauf von Frage-beantworten
 ![Ablaufdiagram](https://github.com/sweIhm-ws2018-19/skillproject-fr-34/blob/master/UML/sprint2Aktivitaetsdiagram.jpg)
+<br> (Abb. 4)
+Das Diagramm zeigt den Ablauf einer gestellten und beantworteten Frage. Dem Spieler sind aber auch die Optionen gegeben, sich Hinweise oder Lösungsvorschläge anzeigen zu lassen. 
 
 
 ### Probleme und daraus resultierende Änderungen
