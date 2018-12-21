@@ -1,4 +1,4 @@
-Sitzungsprotokoll am 21.12.2018
+## Sitzungsprotokoll am 21.12.2018
 * Fragen werden mit Antwortmöglichkeiten ausgegeben A, B oder C
 * Kategorien und Schwierigkeit werden mit Wähle Schwierigkeit/Kategorie [xyz] ausgewählt
 * Soundeffekt soll nach Beantworten ausgegeben werden
