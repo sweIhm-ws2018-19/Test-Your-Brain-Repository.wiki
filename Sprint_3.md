@@ -19,3 +19,9 @@
 # Klassendiagramm wurde überarbeitet
 
 ![Klassendiagram.jpg](https://raw.githubusercontent.com/sweIhm-ws2018-19/Test-Your-Brain-Repository/master/docs/classdiagram.jpg)
+
+#Punktzahl Auslesen
+
+[PunkzahlAuslesen.png](https://github.com/sweIhm-ws2018-19/Test-Your-Brain-Repository/blob/master/UML/PunktzahlAuslesen.png)
+
+#Punktzahl Abspeichern
