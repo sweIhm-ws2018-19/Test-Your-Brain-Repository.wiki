@@ -17,4 +17,4 @@
 
 # Klassendiagramm wurde überarbeitet
 
-[Klassendiagram.jpg](Test-Your-Brain-Repository/docs/classdiagram.jpg)
+![Klassendiagram.jpg](Test-Your-Brain-Repository/docs/classdiagram.jpg)
