@@ -17,4 +17,4 @@
 
 # Klassendiagramm wurde überarbeitet
 
-![Klassendiagram.jpg](Test-Your-Brain-Repository/docs/classdiagram.jpg)
+![Klassendiagram.jpg](https://raw.githubusercontent.com/sweIhm-ws2018-19/Test-Your-Brain-Repository/master/docs/classdiagram.jpg)
