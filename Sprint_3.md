@@ -10,3 +10,11 @@
 - - -
 
 # Sprint 3 Ergebnisse
+
+* Der Spieler muss sich ab jetzt für Antwort a, b oder c entscheiden und "antwort a", "antwort b" oder "antwort c" antworten um die vorgeschlagene Antwortmöglichkeit zu wählen. 
+* Es wird ein Soundeffekt abgespielt sobald eine Antwort gewählt wurde.
+* Highscore wird nach 10 Fragen oder bei beenden des Spiels in Dynamo DB abgespeichert.
+
+# Klassendiagramm wurde überarbeitet
+
+[Klassendiagram.jpg](Test-Your-Brain-Repository/docs/classdiagram.jpg)
