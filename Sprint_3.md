@@ -22,6 +22,6 @@
 
 #Punktzahl Auslesen
 
-[PunkzahlAuslesen.png](https://raw.githubusercontent.com/sweIhm-ws2018-19/Test-Your-Brain-Repository/blob/master/UML/PunktzahlAuslesen.png)
+[PunkzahlAuslesen.png](https://raw.githubusercontent.com/sweIhm-ws2018-19/Test-Your-Brain-Repository/master/UML/PunktzahlAuslesen.png)
 
 #Punktzahl Abspeichern
