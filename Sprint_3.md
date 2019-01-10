@@ -13,7 +13,8 @@
 
 * Der Spieler muss sich ab jetzt für Antwort a, b oder c entscheiden und "antwort a", "antwort b" oder "antwort c" antworten um die vorgeschlagene Antwortmöglichkeit zu wählen. 
 * Es wird ein Soundeffekt abgespielt sobald eine Antwort gewählt wurde.
-* Highscore wird nach 10 Fragen oder bei beenden des Spiels in Dynamo DB abgespeichert.
+* Erreichte Punkte werden nach 10 Fragen oder bei beenden des Spiels in Dynamo DB abgespeichert.
+* Die erreichten Punkte der letzten 3 Runden können jederzeit abgefragt werden
 
 # Klassendiagramm wurde überarbeitet
 
